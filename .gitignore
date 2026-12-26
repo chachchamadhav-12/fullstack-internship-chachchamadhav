@@ -1,0 +1,12 @@
+# Temporary files
+*.tmp
+*.log
+
+# Environment files
+.env
+
+# Dependencies
+node_modules/
+
+# VS Code settings
+.vscode/
