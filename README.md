@@ -19,3 +19,14 @@ I am learning React.js, Tailwind CSS, Node.js, Express.js, MongoDB, REST APIs, G
 - Learn backend development.
 - Build full-stack web applications.
 - Improve practical programming skills.
+
+
+## Skills I Want to Develop
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Git and GitHub
+- Database Management
