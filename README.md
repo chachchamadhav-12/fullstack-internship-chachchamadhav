@@ -1,11 +1,10 @@
 Full Stack Internship:
 -----------------------------
 
-<<<<<<< HEAD
+ HEAD
 =>Personal Information:
-=======
+
 =>rsonal Information:
->>>>>>> c0db3c0 (add headings)
 
 - Name: Chachcha Madhav Pareshbhai
 - College: L.J. College of Computer Application
