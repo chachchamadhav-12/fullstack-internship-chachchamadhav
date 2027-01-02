@@ -1,19 +1,19 @@
 Full Stack Internship:
 -----------------------------
 
-Personal Information:
+=>Personal Information:
 
 - Name: Chachcha Madhav Pareshbhai
 - College: L.J. College of Computer Application
 - Internship Track: Full Stack Development
 
- About Me :-
+=>About Me :-
 
 I am an undergraduate student interested in web development and software development.
 
 I am learning React.js, Tailwind CSS, Node.js, Express.js, MongoDB, REST APIs, Git and GitHub and backend development as part of my internship.
 
- Internship Goals :
+=>Internship Goals :
 
 - Learn Git and GitHub.
 - Understand frontend development.
