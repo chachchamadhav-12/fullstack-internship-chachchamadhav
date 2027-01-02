@@ -34,3 +34,15 @@ I am learning React.js, Tailwind CSS, Node.js, Express.js, MongoDB, REST APIs, G
 - Node.js
 - Git and GitHub
 - Database Management
+
+
+ -->DAY 1:
+ - Create a public repository 
+ - Create README.md file
+ - Create .gitignore file
+ - Upload screenshot on GitHub
+
+ -->DAY 2:
+ - Create my portfolio in plain html5 
+ - Add my image in portfolio file 
+ - Upload screenshot on GitHub
