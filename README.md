@@ -4,7 +4,7 @@ Full Stack Internship:
 Personal Information:
 
 - Name: Chachcha Madhav Pareshbhai
-- College: L.J. Collage of Computer Application
+- College: L.J. College of Computer Application
 - Internship Track: Full Stack Development
 
  About Me :-
